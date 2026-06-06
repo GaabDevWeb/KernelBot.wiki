@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/kernelLogo.svg" alt="KernelBot" width="128">
+</p>
+
 # KernelBot (ACL — Agente de Contexto Local)
 
 > Tutor de chat que responde com base no **material das aulas indexadas** — não na internet aberta.
