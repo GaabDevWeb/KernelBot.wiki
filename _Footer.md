@@ -4,6 +4,6 @@
 
 **[KernelBot](Home)** — tutor de estudo sobre o material das aulas.
 
-[Índice](Índice) · [FAQ](FAQ-—-utilizador-do-chat) · [Como contribuir](Como-contribuir) · [Repositório](https://github.com/GaabDevWeb/KernelBot)
+[Índice](Índice) · [Home](Home) · [FAQ](FAQ-—-utilizador-do-chat) · [Como contribuir](Como-contribuir) · [Visão geral](Visão-geral) · [Backlog](Backlog-e-débitos-técnicos) · [Repositório](https://github.com/GaabDevWeb/KernelBot)
 
-<sub>Wiki do projecto · 2026</sub>
+<sub>Wiki do projecto · junho/2026 · modo <code>anchored</code> por defeito</sub>
