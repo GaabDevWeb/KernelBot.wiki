@@ -1,6 +1,6 @@
 ---
 
-<img align="right" src="images/kernelLogo.svg" width="52" alt="KernelBot">
+<img align="left" src="images/kernelLogo.svg" width="52" alt="KernelBot">
 
 **[KernelBot](Home)** — tutor de estudo sobre o material das aulas.
 
