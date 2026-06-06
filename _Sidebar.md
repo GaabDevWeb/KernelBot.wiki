@@ -110,12 +110,3 @@
 
 </details>
 
----
-
-<sub>
-
-[Repositório](https://github.com/GaabDevWeb/KernelBot) ·
-[docs/wiki/](https://github.com/GaabDevWeb/KernelBot/tree/main/docs/wiki) ·
-[TESTE-LOCAL](https://github.com/GaabDevWeb/KernelBot/blob/main/TESTE-LOCAL.md)
-
-</sub>
