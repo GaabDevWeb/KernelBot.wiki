@@ -1,6 +1,6 @@
 # Arquitetura
 
-[← Índice](README.md)
+[← Índice](Home)
 
 ## Stack tecnológica
 
@@ -91,6 +91,6 @@ Definido em `app/state.py`, montado em `main.py`:
 
 ## Ver também
 
-- [03-estrutura-codigo.md](03-estrutura-codigo.md)
-- [05-bm25-chunking.md](05-bm25-chunking.md)
-- [06-gates-e-decisoes.md](06-gates-e-decisoes.md)
+- [Estrutura do código](Estrutura-do-código)
+- [BM25 e chunking](#-BM25-e-chunking)
+- [Gates e decisões](Gates-e-decisões-de-retrieval)

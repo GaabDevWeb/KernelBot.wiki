@@ -1,6 +1,6 @@
 # APIs e protocolo SSE
 
-[← Índice](README.md)
+[← Índice](Home)
 
 **Última revisão:** junho/2026 (alinhado a `api/routes.py` + `engine/chat_provider.py`).
 
@@ -69,7 +69,7 @@ Todo o stream sai como linhas `data:`. Não há tipos de evento nomeados (`event
 | Texto | Durante a geração | `data: <fragmento>\n\n` (quebras de linha escapadas como `\n`) |
 | Fim | Sempre, no final | `data: [DONE]\n\n` |
 
-O `ACL_META` inicial sai **antes** de qualquer texto. Um **segundo** `[ACL_META]` pode ser emitido pós-geração para override/advisory ou desambiguação (ver [06](06-gates-e-decisoes.md)). O provider LLM pode ser Cursor SDK (default) ou OpenRouter (`ACL_LLM_PROVIDER`) — o contrato SSE é idêntico.
+O `ACL_META` inicial sai **antes** de qualquer texto. Um **segundo** `[ACL_META]` pode ser emitido pós-geração para override/advisory ou desambiguação (ver [06](Gates-e-decisões-de-retrieval)). O provider LLM pode ser Cursor SDK (default) ou OpenRouter (`ACL_LLM_PROVIDER`) — o contrato SSE é idêntico.
 
 ### `[ACL_META]` v=3 — campos sempre presentes
 
@@ -79,7 +79,7 @@ O `ACL_META` inicial sai **antes** de qualquer texto. Um **segundo** `[ACL_META]
 | `label` | Rótulo do escopo (ex.: «Assistente geral», silo) |
 | `sources` | Lista `db:discipline/slug` dos chunks usados |
 | `decision` | `answer` \| `hard_stop` |
-| `reason` | `DecisionReason` (ver [06](06-gates-e-decisoes.md)) |
+| `reason` | `DecisionReason` (ver [06](Gates-e-decisões-de-retrieval)) |
 | `confidence` | `high` \| `medium` \| `low` |
 | `allow_generation` | `true` quando `decision == answer` |
 | `llm_called` | Se o LLM foi efetivamente chamado |
@@ -107,7 +107,7 @@ Construído em `engine/chat_provider.py::_build_meta`.
 Quando `allow_generation=false` (ex.: `provider_error`, override `strict`):
 
 - O stream pode conter apenas `[ACL_META]` + texto fixo de hard stop (sem chamada ao LLM nos casos operacionais).
-- A UI renderiza conforme `reason` — ver [08-frontend-ui.md](08-frontend-ui.md).
+- A UI renderiza conforme `reason` — ver [Frontend e UI](Frontend-e-UI).
 
 ## `/reload` (comando administrativo)
 
@@ -188,6 +188,6 @@ Callbacks aceites (`opts`):
 
 ## Ver também
 
-- [06-gates-e-decisoes.md](06-gates-e-decisoes.md)
-- [08-frontend-ui.md](08-frontend-ui.md)
-- [09-fluxos-operacionais.md](09-fluxos-operacionais.md)
+- [Gates e decisões](Gates-e-decisões-de-retrieval)
+- [Frontend e UI](Frontend-e-UI)
+- [Fluxos operacionais](Fluxos-operacionais)

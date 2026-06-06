@@ -12,9 +12,10 @@ O **KernelBot** combina recuperação léxica (**BM25**) sobre aulas em MySQL co
 
 ### Por onde começar
 
-- **Aluno / curioso:** [FAQ — utilizador](FAQ)
-- **Quem quer contribuir:** [Como contribuir](Contribuir)
-- **Documentação técnica completa:** `docs/wiki/` no repositório → [github.com/<owner>/<repo>/tree/main/docs/wiki](https://github.com/<owner>/<repo>/tree/main/docs/wiki)
+- **Mapa completo:** [Índice — todas as 21 páginas](Índice)
+- **Aluno / curioso:** [FAQ — utilizador](FAQ-—-utilizador-do-chat)
+- **Quem quer contribuir:** [Como contribuir](Como-contribuir)
+- **Documentação técnica:** [Visão geral](Visão-geral) (wiki) · SSOT no repo: [docs/wiki/](https://github.com/GaabDevWeb/KernelBot/tree/main/docs/wiki)
 
 ### Comandos rápidos no chat
 
@@ -43,7 +44,7 @@ O **KernelBot** combina recuperação léxica (**BM25**) sobre aulas em MySQL co
 
 **Badges:** «Modo didático» (`anchored`), «Complemento pedagógico» (bloco extra rotulado), aviso amarelo suave (revisão sugerida, resposta mantida), «Revisão» (modo `strict`).
 
-> FAQ completo e problemas comuns: `docs/wiki/19-faq-usuario.md` no repositório → [github.com/<owner>/<repo>/blob/main/docs/wiki/19-faq-usuario.md](https://github.com/<owner>/<repo>/blob/main/docs/wiki/19-faq-usuario.md)
+> FAQ completo e problemas comuns: [FAQ — utilizador do chat](FAQ-—-utilizador-do-chat)
 
 ---
 
@@ -73,7 +74,7 @@ Pré-requisitos: Python 3.11+, Docker (MySQL staging :3307), chave do provider L
 4. `pytest -q` verde.
 5. Diff focado (uma preocupação por PR).
 
-> Guia completo (mapa de onde mexer, testes por área, smoke manual): `docs/wiki/18-contribuir.md` no repositório → [github.com/<owner>/<repo>/blob/main/docs/wiki/18-contribuir.md](https://github.com/<owner>/<repo>/blob/main/docs/wiki/18-contribuir.md)
+> Guia completo (mapa de onde mexer, testes por área, smoke manual): [Como contribuir](Como-contribuir)
 
 ---
 

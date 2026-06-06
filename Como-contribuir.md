@@ -1,6 +1,6 @@
 # Como contribuir
 
-[← Índice](README.md) · [Início público](00-inicio-publico.md)
+[← Índice](Home) · [Início público](Início,-guia-público)
 
 Guia para quem quer **corrigir bugs**, **melhorar o RAG/UI** ou **actualizar documentação**. Não é necessário conhecer todo o stack — escolha uma área abaixo.
 
@@ -49,7 +49,7 @@ chmod +x bin/*.sh
 
 **Não uses** `python main.py` directo se o `.env` apontar para produção — usa sempre `./bin/staging-serve.sh`.
 
-Guia completo: [TESTE-LOCAL.md](../../TESTE-LOCAL.md) · wiki [13-staging-testes.md](13-staging-testes.md).
+Guia completo: [TESTE-LOCAL](https://github.com/GaabDevWeb/KernelBot/blob/main/TESTE-LOCAL.md) · wiki [Staging e testes](Staging-e-testes-locais).
 
 ### Testes automatizados
 
@@ -76,8 +76,8 @@ Depois de mudanças em retrieval, UI ou contexto:
 
 | Bateria | Ficheiro | Foco |
 |---------|----------|------|
-| Escopo, pin, advisory | [PERGUNTAS-SMOKE-ESCOPO-PIN.md](../../PERGUNTAS-SMOKE-ESCOPO-PIN.md) | 10 turnos rápidos |
-| Memória multi-turno | [PERGUNTAS-SMOKE-HISTORICO-CHAT.md](../../PERGUNTAS-SMOKE-HISTORICO-CHAT.md) | 3 turnos H1–H3 |
+| Escopo, pin, advisory | [Smoke escopo/pin](https://github.com/GaabDevWeb/KernelBot/blob/main/PERGUNTAS-SMOKE-ESCOPO-PIN.md) | 10 turnos rápidos |
+| Memória multi-turno | [Smoke histórico de chat](https://github.com/GaabDevWeb/KernelBot/blob/main/PERGUNTAS-SMOKE-HISTORICO-CHAT.md) | 3 turnos H1–H3 |
 
 URL: http://127.0.0.1:8001 · hard refresh após deploy local.
 
@@ -95,7 +95,7 @@ URL: http://127.0.0.1:8001 · hard refresh após deploy local.
 | Variáveis de ambiente | `.env.staging.example`, `docs/wiki/12-configuracao.md` |
 | Wiki | `docs/wiki/*.md` (SSOT — espelhar para GitHub Wiki depois) |
 
-Estrutura completa: [03-estrutura-codigo.md](03-estrutura-codigo.md).
+Estrutura completa: [Estrutura do código](Estrutura-do-código).
 
 ---
 
@@ -106,7 +106,7 @@ Estrutura completa: [03-estrutura-codigo.md](03-estrutura-codigo.md).
 3. Ingerir para MySQL (`ingest-knowledge.py` / `./bin/staging-ingest-iss.sh`).
 4. `/reload` no KernelBot (`POST /chat` com `message: "/reload"` + `Authorization: Bearer $ACL_RELOAD_BEARER_TOKEN`).
 
-Pipeline: [10-integracao-iss-fase5b.md](10-integracao-iss-fase5b.md).
+Pipeline: [Integração ISS (Fase 5b)](Integração-ISS-(Fase-5b)).
 
 Documentos **meta** (sobre o bot, faculdade) — rascunhos em KernelPlanner `corpus-meta/`; mesma pipeline quando prontos.
 
@@ -116,12 +116,12 @@ Documentos **meta** (sobre o bot, faculdade) — rascunhos em KernelPlanner `cor
 
 | Acção | Onde |
 |-------|------|
-| Wiki técnica | `docs/wiki/` — actualizar índice em [README.md](README.md) |
+| Wiki técnica | `docs/wiki/` — actualizar índice em [Home](Home) |
 | Camada pública | `00-inicio-publico.md`, `18-contribuir.md`, `19-faq-usuario.md` |
 | Entrada curta na raiz | `documentation.md` (aponta para a wiki) |
-| Prompt agente doc (Fase 6) | [PROMPT-AGENTE-DOCUMENTACAO.md](../PROMPT-AGENTE-DOCUMENTACAO.md) |
+| Prompt agente doc (Fase 6) | [Prompt agente documentação](https://github.com/GaabDevWeb/KernelBot/blob/main/docs/PROMPT-AGENTE-DOCUMENTACAO.md) |
 
-Ao adicionar página nova: incluir no índice da wiki e, se for pública, linkar a partir de [00-inicio-publico.md](00-inicio-publico.md).
+Ao adicionar página nova: incluir no índice da wiki e, se for pública, linkar a partir de [Início — guia público](Início,-guia-público).
 
 ---
 
@@ -130,12 +130,12 @@ Ao adicionar página nova: incluir no índice da wiki e, se for pública, linkar
 - Seguir padrões existentes no ficheiro que editas (naming, imports, testes).
 - Commits: mensagem clara no imperativo («fix advisory when [Fonte:] present»).
 - Não commitar `.env`, credenciais ou dumps MySQL.
-- Documentar variáveis novas em [12-configuracao.md](12-configuracao.md).
+- Documentar variáveis novas em [Configuração](Configuração).
 
 ---
 
 ## Ver também
 
-- [FAQ — utilizador](19-faq-usuario.md) — linguagem para alunos (útil ao escrever UX)
-- [Segurança e logs](14-seguranca-observabilidade.md) — redacção de segredos
-- [Backlog](16-backlog.md) — débitos conhecidos
+- [FAQ — utilizador](FAQ-—-utilizador-do-chat) — linguagem para alunos (útil ao escrever UX)
+- [Segurança e logs](Segurança-e-observabilidade) — redacção de segredos
+- [Backlog](Backlog-e-débitos-técnicos) — débitos conhecidos

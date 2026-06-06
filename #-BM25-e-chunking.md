@@ -1,6 +1,6 @@
 # BM25 e chunking (Opção B2)
 
-[← Índice](README.md) · Ver também [11-enriquecimento-lexico-b2.md](11-enriquecimento-lexico-b2.md)
+[← Índice](Home) · Ver também [Enriquecimento léxico (B2)](Enriquecimento-léxico-(Opção-B2))
 
 ## Visão geral do pipeline de indexação
 
@@ -94,9 +94,9 @@ Boot e `/reload` **não** falham — aula continua indexável.
 | Query keyword | Tende a recuperar chunk 0 → LLM vê meta no trecho |
 | Query sobre meio da aula | Pode recuperar chunk 2 sem meta no texto do prompt |
 
-Backlog: injecção de meta uma vez por `source` no prompt — [16-backlog.md](16-backlog.md).
+Backlog: injecção de meta uma vez por `source` no prompt — [Backlog](Backlog-e-débitos-técnicos).
 
 ## Ver também
 
-- [04-dados-e-mysql.md](04-dados-e-mysql.md)
-- [06-gates-e-decisoes.md](06-gates-e-decisoes.md)
+- [Dados e MySQL](Dados-e-MySQL)
+- [Gates e decisões](Gates-e-decisões-de-retrieval)

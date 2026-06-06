@@ -1,6 +1,6 @@
 # Visão geral
 
-[← Índice](README.md)
+[← Índice](Home)
 
 ## O que é o ACL (KernelBot)
 
@@ -12,9 +12,9 @@ O **ACL — Agente de Contexto Local** é um chatbot educacional que combina:
 
 Regra de ouro: o retrieval **orienta** fontes, `reason` e advisory pós-geração (`engine/retrieval.py`). Os trechos RAG são **evidência primária** do curso (default `grounding_anchored.txt`), não SSOT absoluto — extensão pedagógica rotulada é permitida; use `ACL_GROUNDING_POLICY=strict` para o modo conservador.
 
-**Memória de conversa (POC):** o browser envia `history` opcional no `POST /chat`; persistência em `localStorage` (`acl_conversation_v1`). Ver [07-apis-e-sse.md](07-apis-e-sse.md) e [FAQ](19-faq-usuario.md).
+**Memória de conversa (POC):** o browser envia `history` opcional no `POST /chat`; persistência em `localStorage` (`acl_conversation_v1`). Ver [APIs e protocolo SSE](APIs-e-protocolo-SSE) e [FAQ](FAQ-—-utilizador-do-chat).
 
-> Linguagem não técnica: [Início — guia público](00-inicio-publico.md)
+> Linguagem não técnica: [Início — guia público](Início,-guia-público)
 
 ## Problema que o sistema resolve
 
@@ -69,6 +69,6 @@ flowchart LR
 
 ## Próximos passos de leitura
 
-- Arquitectura: [02-arquitetura.md](02-arquitetura.md)
-- Enriquecimento B2 (histórico completo): [11-enriquecimento-lexico-b2.md](11-enriquecimento-lexico-b2.md)
-- Testar localmente: [13-staging-testes.md](13-staging-testes.md)
+- Arquitectura: [Arquitetura](Arquitetura)
+- Enriquecimento B2 (histórico completo): [Enriquecimento léxico (B2)](Enriquecimento-léxico-(Opção-B2))
+- Testar localmente: [Staging e testes](Staging-e-testes-locais)

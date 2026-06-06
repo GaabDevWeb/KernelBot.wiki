@@ -1,6 +1,6 @@
 # FAQ — utilizador do chat
 
-[← Índice](README.md) · [Início público](00-inicio-publico.md)
+[← Índice](Home) · [Início público](Início,-guia-público)
 
 Perguntas frequentes para **alunos** e **curiosos** que usam o KernelBot no browser. Para detalhe técnico, ver a wiki 01–17.
 
@@ -138,12 +138,12 @@ Se a resposta for vaga ou disser que não encontrou na base:
 | Chat não abre (`connection refused`) | Servidor local não está em http://127.0.0.1:8001 |
 | Perdeu o histórico | Clicou Nova conversa, outro browser, ou limpou dados do site |
 
-Operadores: [TESTE-LOCAL.md](../../TESTE-LOCAL.md).
+Operadores: [TESTE-LOCAL](https://github.com/GaabDevWeb/KernelBot/blob/main/TESTE-LOCAL.md).
 
 ---
 
 ## Ver também
 
-- [Início público](00-inicio-publico.md)
-- [Como contribuir](18-contribuir.md) — reportar bugs ou sugerir melhorias
-- [08-frontend-ui.md](08-frontend-ui.md) — detalhe técnico da UI
+- [Início público](Início,-guia-público)
+- [Como contribuir](Como-contribuir) — reportar bugs ou sugerir melhorias
+- [Frontend e UI](Frontend-e-UI) — detalhe técnico da UI

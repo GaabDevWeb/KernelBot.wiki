@@ -1,6 +1,6 @@
 # Dados e MySQL
 
-[← Índice](README.md)
+[← Índice](Home)
 
 ## Contrato de dados
 
@@ -48,7 +48,7 @@ FROM knowledge
 WHERE active = 1;
 ```
 
-**Backlog:** `LIMIT` por batch para evitar OOM em catálogos grandes — ver [16-backlog.md](16-backlog.md).
+**Backlog:** `LIMIT` por batch para evitar OOM em catálogos grandes — ver [Backlog](Backlog-e-débitos-técnicos).
 
 ## Guard de tamanho
 
@@ -86,5 +86,5 @@ Usado por:
 
 ## Ver também
 
-- [10-integracao-iss-fase5b.md](10-integracao-iss-fase5b.md)
-- [13-staging-testes.md](13-staging-testes.md)
+- [Integração ISS (Fase 5b)](Integração-ISS-(Fase-5b))
+- [Staging e testes](Staging-e-testes-locais)

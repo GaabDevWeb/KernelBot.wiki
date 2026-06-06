@@ -1,6 +1,6 @@
 # Configuração
 
-[← Índice](README.md)
+[← Índice](Home)
 
 **Última revisão:** junho/2026 (alinhado a `core/config.py` + `.env.example`).
 
@@ -101,7 +101,7 @@ Fonte do índice BM25. Variáveis lidas por `Settings.load()`:
 | `ACL_RELOAD_BEARER_TOKEN` | Bearer para `/reload` e `GET /health/catalog`; ausente → 503 |
 | `KERNELBOT_RELOAD_TOKEN` | Alias legado aceite como token (workflow ISS) |
 
-Ver [07-apis-e-sse.md](07-apis-e-sse.md#reload-comando-administrativo).
+Ver [APIs e protocolo SSE](APIs-e-protocolo-SSE#reload-comando-administrativo).
 
 ## Logging
 
@@ -110,7 +110,7 @@ Ver [07-apis-e-sse.md](07-apis-e-sse.md#reload-comando-administrativo).
 | `ACL_LOG_FORMAT` | `text` | `text` (legível) ou `json` (uma linha por evento) |
 | `ACL_LOG_LEVEL` | `INFO` | `DEBUG` inclui evento `retrieval_gates_inputs` |
 
-`SecretRedactingFilter` em `core/logging_config.py` — ver [14-seguranca-observabilidade.md](14-seguranca-observabilidade.md).
+`SecretRedactingFilter` em `core/logging_config.py` — ver [Segurança e observabilidade](Segurança-e-observabilidade).
 
 ## Cursor SDK
 
@@ -128,10 +128,10 @@ Todos são **obrigatórios** no boot (ausência → `RuntimeError`):
 | `grounding_permissive.txt` | `hybrid` sem chunks no prompt |
 | `grounding_disambiguation.txt` | `ACL_DISAMBIGUATION_ENABLED=true` + `ambiguous_retrieval` |
 | `catalog_router.txt` | Sempre (carregado) |
-| `sticky_instruction.txt` | Merge no pin (`_assemble_system_content`) — ver [09](09-fluxos-operacionais.md) |
+| `sticky_instruction.txt` | Merge no pin (`_assemble_system_content`) — ver [09](Fluxos-operacionais) |
 
 ## Ver também
 
-- [17-prompts-referencia.md](17-prompts-referencia.md)
-- [13-staging-testes.md](13-staging-testes.md)
-- [07-apis-e-sse.md](07-apis-e-sse.md)
+- [Referência de prompts](Referência-de-prompts)
+- [Staging e testes](Staging-e-testes-locais)
+- [APIs e protocolo SSE](APIs-e-protocolo-SSE)

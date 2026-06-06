@@ -1,4 +1,4 @@
-[← Índice](README.md)
+[← Índice](Home)
 
 Página de entrada para **alunos**, **curiosos** e **novos contribuidores**. A documentação técnica completa continua nas secções numeradas (01–17).
 
@@ -20,10 +20,10 @@ O **KernelBot** (ACL — Agente de Contexto Local) é um tutor de chat que respo
 
 | Perfil | Comece por |
 |--------|------------|
-| **Aluno / utilizador do chat** | [FAQ — utilizador](19-faq-usuario.md) |
-| **Quem quer contribuir com código ou conteúdo** | [Como contribuir](18-contribuir.md) |
-| **Dev / operador** | [Visão geral técnica](01-visao-geral.md) → [Arquitetura](02-arquitetura.md) |
-| **Testar localmente** | [TESTE-LOCAL.md](../../TESTE-LOCAL.md) (raiz do repo) |
+| **Aluno / utilizador do chat** | [FAQ — utilizador](FAQ-—-utilizador-do-chat) |
+| **Quem quer contribuir com código ou conteúdo** | [Como contribuir](Como-contribuir) |
+| **Dev / operador** | [Visão geral técnica](Visão-geral) → [Arquitetura](Arquitetura) |
+| **Testar localmente** | [TESTE-LOCAL](https://github.com/GaabDevWeb/KernelBot/blob/main/TESTE-LOCAL.md) (raiz do repo) |
 
 ## Ecossistema (visão simples)
 
@@ -51,7 +51,7 @@ flowchart LR
 | `/reset` ou `/limpar` | Limpa o tema fixado (pin) |
 | **Nova conversa** (botão no header) | Limpa histórico local + pin |
 
-Detalhe e exemplos: [FAQ — utilizador](19-faq-usuario.md).
+Detalhe e exemplos: [FAQ — utilizador](FAQ-—-utilizador-do-chat).
 
 ## Documentação por camada
 
@@ -59,7 +59,7 @@ Detalhe e exemplos: [FAQ — utilizador](19-faq-usuario.md).
 |--------|---------|---------|
 | **Pública** | 00, 18, 19 | Todos |
 | **Técnica** | 01–17 | Devs, operadores, RAG |
-| **Operacional** | [TESTE-LOCAL.md](../../TESTE-LOCAL.md), [PERGUNTAS-SMOKE-*.md](../../PERGUNTAS-SMOKE-ESCOPO-PIN.md) | Quem valida releases |
+| **Operacional** | [TESTE-LOCAL](https://github.com/GaabDevWeb/KernelBot/blob/main/TESTE-LOCAL.md), [Smoke escopo/pin](https://github.com/GaabDevWeb/KernelBot/blob/main/PERGUNTAS-SMOKE-ESCOPO-PIN.md) | Quem valida releases |
 
 ## Estado do projecto (junho/2026)
 
@@ -73,6 +73,6 @@ Detalhe e exemplos: [FAQ — utilizador](19-faq-usuario.md).
 
 ## Ver também
 
-- [FAQ — utilizador](19-faq-usuario.md)
-- [Como contribuir](18-contribuir.md)
-- [Visão geral técnica](01-visao-geral.md)
+- [FAQ — utilizador](FAQ-—-utilizador-do-chat)
+- [Como contribuir](Como-contribuir)
+- [Visão geral técnica](Visão-geral)

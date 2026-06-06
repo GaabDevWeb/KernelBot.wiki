@@ -1,6 +1,6 @@
 # Enriquecimento léxico (Opção B2)
 
-[← Índice](README.md) · Ver também [05-bm25-chunking.md](05-bm25-chunking.md)
+[← Índice](Home) · Ver também [BM25 e chunking](#-BM25-e-chunking)
 
 ## Objetivo de negócio
 
@@ -76,7 +76,7 @@ _chunk_text()
 |------|---------|
 | Prompt mais limpo para o aluno | Query sobre meio da aula pode não mostrar keywords ao LLM |
 
-Backlog opcional: uma linha de meta por `source` no prompt — [16-backlog.md](16-backlog.md).
+Backlog opcional: uma linha de meta por `source` no prompt — [Backlog](Backlog-e-débitos-técnicos).
 
 ## Deploy coordenado
 
@@ -96,5 +96,5 @@ Backlog opcional: uma linha de meta por `source` no prompt — [16-backlog.md](1
 
 ## Ver também
 
-- [10-integracao-iss-fase5b.md](10-integracao-iss-fase5b.md)
-- [06-gates-e-decisoes.md](06-gates-e-decisoes.md)
+- [Integração ISS (Fase 5b)](Integração-ISS-(Fase-5b))
+- [Gates e decisões](Gates-e-decisões-de-retrieval)

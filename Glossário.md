@@ -1,6 +1,6 @@
 # Glossário
 
-[← Índice](README.md)
+[← Índice](Home)
 
 | Termo | Definição |
 |-------|-----------|

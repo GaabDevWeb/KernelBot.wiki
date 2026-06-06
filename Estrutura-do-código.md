@@ -1,6 +1,6 @@
 # Estrutura do código
 
-[← Índice](README.md)
+[← Índice](Home)
 
 ## Árvore do repositório
 
@@ -117,5 +117,5 @@ KernelBot/
 
 ## Ver também
 
-- [04-dados-e-mysql.md](04-dados-e-mysql.md)
-- [07-apis-e-sse.md](07-apis-e-sse.md)
+- [Dados e MySQL](Dados-e-MySQL)
+- [APIs e protocolo SSE](APIs-e-protocolo-SSE)

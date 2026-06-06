@@ -1,6 +1,6 @@
 # Staging e testes locais
 
-[← Índice](README.md) · Guia rápido: [TESTE-LOCAL.md](../../TESTE-LOCAL.md)
+[← Índice](Home) · Guia rápido: [TESTE-LOCAL](https://github.com/GaabDevWeb/KernelBot/blob/main/TESTE-LOCAL.md)
 
 ## Pré-requisitos
 
@@ -85,7 +85,7 @@ Com apenas `_staging/legacy-modelagem` e `_staging/fluencia-b2`:
 | Resposta boa + aviso no final | Falha de ingest B2 |
 | Score 1.00 no rodapé | — |
 
-É calibração de `post_generation_flags()` — ver [06-gates-e-decisoes.md](06-gates-e-decisoes.md).
+É calibração de `post_generation_flags()` — ver [Gates e decisões](Gates-e-decisões-de-retrieval).
 
 ## Health check
 
@@ -95,7 +95,7 @@ curl -s http://127.0.0.1:8001/health/catalog | jq .
 
 ## Smoke test de latência (UI + SSE)
 
-Ver passos detalhados em [TESTE-LOCAL.md](../../TESTE-LOCAL.md#smoke-test-de-latência-browser). Resumo:
+Ver passos detalhados em [TESTE-LOCAL — smoke browser](https://github.com/GaabDevWeb/KernelBot/blob/main/TESTE-LOCAL.md#smoke-test-de-latência-browser). Resumo:
 
 | Passo | O que valida |
 |-------|----------------|
@@ -105,6 +105,6 @@ Ver passos detalhados em [TESTE-LOCAL.md](../../TESTE-LOCAL.md#smoke-test-de-lat
 
 ## Ver também
 
-- [12-configuracao.md](12-configuracao.md)
-- [09-fluxos-operacionais.md](09-fluxos-operacionais.md)
-- [08-frontend-ui.md](08-frontend-ui.md)
+- [Configuração](Configuração)
+- [Fluxos operacionais](Fluxos-operacionais)
+- [Frontend e UI](Frontend-e-UI)

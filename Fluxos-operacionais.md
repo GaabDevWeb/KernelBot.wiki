@@ -1,6 +1,6 @@
 # Fluxos operacionais
 
-[← Índice](README.md)
+[← Índice](Home)
 
 ## 1. Boot do servidor
 
@@ -71,7 +71,7 @@ Push ISS (content/ + jsons/)
   → KernelBot índice RAM actualizado
 ```
 
-Detalhe: [10-integracao-iss-fase5b.md](10-integracao-iss-fase5b.md).
+Detalhe: [Integração ISS (Fase 5b)](Integração-ISS-(Fase-5b)).
 
 ## 7. Staging local (resumo)
 
@@ -79,8 +79,8 @@ Detalhe: [10-integracao-iss-fase5b.md](10-integracao-iss-fase5b.md).
 staging-setup.sh → staging-serve.sh → browser :8001
 ```
 
-Detalhe: [13-staging-testes.md](13-staging-testes.md).
+Detalhe: [Staging e testes](Staging-e-testes-locais).
 
 ## Ver também
 
-- [02-arquitetura.md](02-arquitetura.md)
+- [Arquitetura](Arquitetura)

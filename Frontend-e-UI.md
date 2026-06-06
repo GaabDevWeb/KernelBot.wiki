@@ -1,6 +1,6 @@
 # Frontend e UI
 
-[← Índice](README.md)
+[← Índice](Home)
 
 ## Stack UI
 
@@ -120,7 +120,7 @@ A UI mostra (quando disponível no `[ACL_META]`):
 
 Persistência sobrevive refresh e fechar aba (mesma origem). Sem autenticação — POC local.
 
-Detalhe API: [07-apis-e-sse.md](07-apis-e-sse.md) · FAQ: [19-faq-usuario.md](19-faq-usuario.md).
+Detalhe API: [APIs e protocolo SSE](APIs-e-protocolo-SSE) · FAQ: [FAQ — utilizador](FAQ-—-utilizador-do-chat).
 
 ## Sessão e pin (servidor)
 
@@ -136,5 +136,5 @@ Renderização client-side das mensagens do assistente (biblioteca conforme `ui.
 
 ## Ver também
 
-- [07-apis-e-sse.md](07-apis-e-sse.md)
-- [06-gates-e-decisoes.md](06-gates-e-decisoes.md)
+- [APIs e protocolo SSE](APIs-e-protocolo-SSE)
+- [Gates e decisões](Gates-e-decisões-de-retrieval)

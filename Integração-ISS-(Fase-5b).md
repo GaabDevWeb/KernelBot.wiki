@@ -1,6 +1,6 @@
 # Integração ISS (Fase 5b)
 
-[← Índice](README.md)
+[← Índice](Home)
 
 ## Papéis dos repositórios
 
@@ -74,5 +74,5 @@ Objetivos: {csv separado por ;}
 
 ## Ver também
 
-- [11-enriquecimento-lexico-b2.md](11-enriquecimento-lexico-b2.md)
-- [04-dados-e-mysql.md](04-dados-e-mysql.md)
+- [Enriquecimento léxico (B2)](Enriquecimento-léxico-(Opção-B2))
+- [Dados e MySQL](Dados-e-MySQL)

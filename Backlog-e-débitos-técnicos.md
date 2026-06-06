@@ -1,6 +1,6 @@
 # Backlog e débitos técnicos
 
-[← Índice](README.md)
+[← Índice](Home)
 
 ## Concluído recentemente (junho/2026)
 

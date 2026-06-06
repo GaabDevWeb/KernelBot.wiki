@@ -1,6 +1,6 @@
 # Referência de prompts (ACL + CL4R1T4S)
 
-[← Índice](README.md)
+[← Índice](Home)
 
 Documentação de **engenharia de prompts** do KernelBot: arquitetura actual dos ficheiros em `core/systemPrompt/`, inventário do corpus de referência **CL4R1T4S** (repositório irmão, tipicamente `../CL4R1T4S`) e padrões reutilizáveis para agentes retrieval-first.
 
@@ -86,7 +86,7 @@ Carregamento: `core/config.py` → `Settings.load()`; falha de boot se algum fic
 | Pós-geração `post_generation_misalignment` | `engine/retrieval.py`, `chat_provider.py` |
 | Pin por sessão (TTL) | `engine/pinned_store.py` |
 
-Ver também [06-gates-e-decisoes.md](06-gates-e-decisoes.md) e [12-configuracao.md](12-configuracao.md).
+Ver também [Gates e decisões](Gates-e-decisões-de-retrieval) e [Configuração](Configuração).
 
 ### Imposto cognitivo
 
@@ -220,7 +220,7 @@ Repositório de **prompts de referência** (vazamentos / documentação pública
 | P3 | Testes `tests/test_context_grounding.py` | `_select_grounding`, formatação `[Fonte N]`, `build_decision` fallback/disambiguation |
 | P4 | Sincronizar esta página quando mudar `core/systemPrompt/` | — |
 
-Itens relacionados no backlog geral: [16-backlog.md](16-backlog.md) (B4 meta no prompt).
+Itens relacionados no backlog geral: [Backlog](Backlog-e-débitos-técnicos) (B4 meta no prompt).
 
 ---
 
@@ -228,9 +228,9 @@ Itens relacionados no backlog geral: [16-backlog.md](16-backlog.md) (B4 meta no 
 
 | Documento | Conteúdo |
 |-----------|----------|
-| [12-configuracao.md](12-configuracao.md) | Variáveis `.env` e ficheiros de prompt no boot |
-| [02-arquitetura.md](02-arquitetura.md) | Fluxo retrieval → prompt → OpenRouter |
-| [06-gates-e-decisoes.md](06-gates-e-decisoes.md) | Thresholds e hard stop |
-| [09-fluxos-operacionais.md](09-fluxos-operacionais.md) | Pin, comandos, reload |
+| [Configuração](Configuração) | Variáveis `.env` e ficheiros de prompt no boot |
+| [Arquitetura](Arquitetura) | Fluxo retrieval → prompt → OpenRouter |
+| [Gates e decisões](Gates-e-decisões-de-retrieval) | Thresholds e hard stop |
+| [Fluxos operacionais](Fluxos-operacionais) | Pin, comandos, reload |
 | `agent.md` (raiz) | Brief de auditoria / reescrita de prompts |
 | Repositório **CL4R1T4S** | Corpus de referência (não versionado dentro do KernelBot) |

@@ -1,6 +1,6 @@
 # Gates e decisões de retrieval
 
-[← Índice](README.md)
+[← Índice](Home)
 
 ## Filosofia
 
@@ -137,10 +137,10 @@ indicou que ela pode ter saído do escopo das fontes.
 
 ## Calibração
 
-Os defaults são **conservadores** por design. Ajuste via `.env` após bateria de casos reais — documentar mudanças no [Backlog](16-backlog.md).
+Os defaults são **conservadores** por design. Ajuste via `.env` após bateria de casos reais — documentar mudanças no [Backlog](Backlog-e-débitos-técnicos).
 
 ## Ver também
 
-- [07-apis-e-sse.md](07-apis-e-sse.md) — `ACL_META` no SSE
-- [08-frontend-ui.md](08-frontend-ui.md) — UI por `reason`
-- [13-staging-testes.md](13-staging-testes.md) — perguntas de teste
+- [APIs e protocolo SSE](APIs-e-protocolo-SSE) — `ACL_META` no SSE
+- [Frontend e UI](Frontend-e-UI) — UI por `reason`
+- [Staging e testes](Staging-e-testes-locais) — perguntas de teste
