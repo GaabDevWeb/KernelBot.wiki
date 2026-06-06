@@ -1,4 +1,3 @@
----
 
 <img align="left" src="images/kernelLogo.svg" width="52" alt="KernelBot">
 
@@ -6,4 +5,4 @@
 
 [Índice](Índice) · [Home](Home) · [FAQ](FAQ-—-utilizador-do-chat) · [Como contribuir](Como-contribuir) · [Visão geral](Visão-geral) · [Backlog](Backlog-e-débitos-técnicos) · [Repositório](https://github.com/GaabDevWeb/KernelBot)
 
-<sub>Wiki do projecto · junho/2026 · modo <code>anchored</code> por defeito</sub>
+<sub>Wiki do projecto · junho/2026 · modo</sub>
