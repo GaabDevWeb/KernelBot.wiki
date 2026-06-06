@@ -1,5 +1,3 @@
----
-
 **[KernelBot](Home)** · ACL — Agente de Contexto Local
 
 [Índice](Índice) · [Home](Home) · [FAQ](FAQ-—-utilizador-do-chat) · [Como contribuir](Como-contribuir) · [Visão geral](Visão-geral) · [Backlog](Backlog-e-débitos-técnicos)
