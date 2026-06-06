@@ -1,127 +1,120 @@
-<!--
-  GITHUB WIKI — página _Sidebar (copy-paste integral no editor "Create new page" → título: _Sidebar)
-  Os links [[...]] devem coincidir com o título EXACTO de cada página na Wiki.
-  Se um link não resolver, renomeie a página na Wiki ou ajuste o texto entre [[ ]].
-  Substituir <owner>/<repo> pelos valores reais do GitHub.
--->
+**[KernelBot](Home)** · ACL
 
-**[KernelBot](Home)** · ACL — Agente de Contexto Local
-
-> Tutor com **BM25** + LLM sobre aulas indexadas em MySQL. SSOT técnico também em [`docs/wiki/`](https://github.com/<owner>/<repo>/tree/main/docs/wiki).
+<sub>RAG BM25 · MySQL · LLM anchored</sub>
 
 ---
 
-### Começar aqui
+<details open>
+<summary><strong>Início</strong></summary>
 
-| Perfil | Páginas |
-|--------|---------|
-| Aluno / curioso | [[Início, guia público]] → [[FAQ — utilizador do chat]] |
-| Novo contribuidor | [[Início, guia público]] → [[Como contribuir]] → [[Staging e testes locais]] |
-| Dev / RAG | [[Visão geral]] → [[Arquitetura]] → [[Gates e decisões de retrieval]] |
-| Operador | [[Integração ISS (Fase 5b)]] → [[Configuração]] → [[Staging e testes locais]] |
+- [Home](Home)
+- [Início — guia público](Início,-guia-público)
+- [Visão geral](Visão-geral)
+- [Glossário](Glossário)
 
----
+</details>
 
-### Camada pública
+<details open>
+<summary><strong>Utilizador</strong></summary>
 
-- [[Home]]
-- [[Início, guia público]]
-- [[FAQ — utilizador do chat]]
-- [[Como contribuir]]
+- [FAQ — utilizador do chat](FAQ-—-utilizador-do-chat)
+- [Comandos no chat](FAQ-—-utilizador-do-chat#comandos-no-início-da-mensagem)
+- [Pin / Continuando…](FAQ-—-utilizador-do-chat#o-que-é-«tema-fixado»-ou-«continuando»)
+- [Memória da conversa](FAQ-—-utilizador-do-chat#memória-da-conversa)
+- [Fontes e badges](FAQ-—-utilizador-do-chat#o-que-significa-fonte-db)
 
----
+</details>
 
-### Visão & arquitetura
+<details>
+<summary><strong>Arquitetura</strong></summary>
 
-- [[Visão geral]]
-- [[Arquitetura]]
-- [[Estrutura do código]]
-- [[Fluxos operacionais]]
+- [Arquitetura](Arquitetura)
+- [Estrutura do código](Estrutura-do-código)
+- [Fluxos operacionais](Fluxos-operacionais)
+- [Boot do servidor](Fluxos-operacionais#1-boot-do-servidor)
+- [Fluxo de chat](Fluxos-operacionais#2-fluxo-de-chat-happy-path)
+- [Pin de contexto](Fluxos-operacionais#4-pin-de-contexto)
+- [Reload de índice](Fluxos-operacionais#5-reload-de-índice)
+- [Pipeline ISS](Fluxos-operacionais#6-pipeline-iss--kernelbot-produção)
 
----
+</details>
 
-### RAG & retrieval
+<details>
+<summary><strong>Dados &amp; retrieval</strong></summary>
 
-- [[BM25 e chunking]]
-- [[Enriquecimento léxico (Opção B2)]]
-- [[Gates e decisões de retrieval]]
-- [[Referência de prompts]]
+- [Dados e MySQL](Dados-e-MySQL)
+- [BM25 e chunking](#-BM25-e-chunking)
+- [Enriquecimento léxico (B2)](Enriquecimento-léxico-(Opção-B2))
+- [Gates e decisões](Gates-e-decisões-de-retrieval)
+- [DecisionReason](Gates-e-decisões-de-retrieval#decisionreason--catálogo)
+- [Pós-geração / advisory](Gates-e-decisões-de-retrieval#pós-geração-post_generation_flags)
+- [Grounding strict / anchored](Gates-e-decisões-de-retrieval#contratos-de-grounding-condicionais)
 
-**Fluxo resumido:** query → BM25 → `reason` → chunks no prompt → LLM → advisory/override pós-geração.
+</details>
 
----
+<details>
+<summary><strong>API &amp; UI</strong></summary>
 
-### API & interface
+- [APIs e protocolo SSE](APIs-e-protocolo-SSE)
+- [POST /chat](APIs-e-protocolo-SSE#post-chat)
+- [Campo history (POC)](APIs-e-protocolo-SSE#campo-history-poc-memória-de-conversa)
+- [Protocolo SSE / ACL_META](APIs-e-protocolo-SSE#protocolo-sse)
+- [/reload administrativo](APIs-e-protocolo-SSE#reload-comando-administrativo)
+- [Frontend e UI](Frontend-e-UI)
+- [Contrato ACL_META v=3](Frontend-e-UI#contrato-ui--acl_meta-v3)
+- [Histórico no browser](Frontend-e-UI#histórico-de-conversa-browser)
+- [Sessão e pin](Frontend-e-UI#sessão-e-pin-servidor)
 
-- [[APIs e protocolo SSE]]
-  - `POST /chat` · SSE `[ACL_META]` · `history` · `/reload`
-- [[Frontend e UI]]
-  - Pin · scope hints · `localStorage` · Nova conversa
+</details>
 
----
+<details>
+<summary><strong>Operação</strong></summary>
 
-### Dados & pipeline
+- [Configuração](Configuração)
+- [Provider LLM](Configuração#provider-llm-boot)
+- [MySQL](Configuração#mysql-boot)
+- [Pin e histórico](Configuração#contexto-fixado-pin-e-histórico)
+- [Reload / health CI](Configuração#reload--health-ci)
+- [Staging e testes locais](Staging-e-testes-locais)
+- [Segurança e observabilidade](Segurança-e-observabilidade)
+- [Integração ISS (Fase 5b)](Integração-ISS-(Fase-5b))
 
-- [[Dados e MySQL]]
-- [[Integração ISS (Fase 5b)]]
-  - Ingest → MySQL → `/reload` → índice RAM
+</details>
 
----
+<details>
+<summary><strong>Referência</strong></summary>
 
-### Operação & ambiente
+- [Referência de prompts](Referência-de-prompts)
+- [Backlog e débitos técnicos](Backlog-e-débitos-técnicos)
 
-- [[Configuração]]
-  - `.env` · `ACL_LLM_PROVIDER` · `ACL_GROUNDING_POLICY` · pin/history
-- [[Staging e testes locais]]
-  - `./bin/staging-setup.sh` · `./bin/staging-serve.sh` · `:8001`
-- [[Segurança e observabilidade]]
-  - Bearer `/reload` · redacção de segredos · logs
+</details>
 
----
+<details>
+<summary><strong>Contribuir</strong></summary>
 
-### Referência & planeamento
+- [Como contribuir](Como-contribuir)
+- [Ambiente local](Como-contribuir#ambiente-local-kernelbot)
+- [Smoke manual](Como-contribuir#smoke-manual-browser)
+- [Onde mexer no código](Como-contribuir#onde-mexer-mapa-rápido)
 
-- [[Glossário]]
-- [[Backlog e débitos técnicos]]
+</details>
 
----
+<details>
+<summary><strong>Por perfil</strong></summary>
 
-### Repositório (externo)
+- **Aluno** → [FAQ](FAQ-—-utilizador-do-chat)
+- **Novo dev** → [Visão geral](Visão-geral) · [Arquitetura](Arquitetura) · [APIs](APIs-e-protocolo-SSE)
+- **RAG / debug** → [Gates](Gates-e-decisões-de-retrieval) · [BM25](#-BM25-e-chunking) · [Prompts](Referência-de-prompts)
+- **Operador** → [Staging](Staging-e-testes-locais) · [Config](Configuração) · [ISS](Integração-ISS-(Fase-5b))
 
-| Recurso | Link |
-|---------|------|
-| Código fonte | [github.com/<owner>/<repo>](https://github.com/<owner>/<repo>) |
-| Wiki SSOT (`docs/wiki/`) | [tree/main/docs/wiki](https://github.com/<owner>/<repo>/tree/main/docs/wiki) |
-| Staging local | [TESTE-LOCAL.md](https://github.com/<owner>/<repo>/blob/main/TESTE-LOCAL.md) |
-| Smoke pin/escopo | [PERGUNTAS-SMOKE-ESCOPO-PIN.md](https://github.com/<owner>/<repo>/blob/main/PERGUNTAS-SMOKE-ESCOPO-PIN.md) |
-| Smoke histórico chat | [PERGUNTAS-SMOKE-HISTORICO-CHAT.md](https://github.com/<owner>/<repo>/blob/main/PERGUNTAS-SMOKE-HISTORICO-CHAT.md) |
-
----
-
-### Índice completo (21 páginas)
-
-1. [[Home]]
-2. [[Início, guia público]]
-3. [[FAQ — utilizador do chat]]
-4. [[Como contribuir]]
-5. [[Visão geral]]
-6. [[Arquitetura]]
-7. [[Estrutura do código]]
-8. [[Dados e MySQL]]
-9. [[BM25 e chunking]]
-10. [[Enriquecimento léxico (Opção B2)]]
-11. [[Gates e decisões de retrieval]]
-12. [[APIs e protocolo SSE]]
-13. [[Frontend e UI]]
-14. [[Fluxos operacionais]]
-15. [[Integração ISS (Fase 5b)]]
-16. [[Configuração]]
-17. [[Staging e testes locais]]
-18. [[Segurança e observabilidade]]
-19. [[Glossário]]
-20. [[Referência de prompts]]
-21. [[Backlog e débitos técnicos]]
+</details>
 
 ---
 
-<sub>Sidebar · junho/2026 · alinhada a <code>docs/wiki/</code></sub>
+<sub>
+
+[Repositório](https://github.com/GaabDevWeb/KernelBot) ·
+[docs/wiki/](https://github.com/GaabDevWeb/KernelBot/tree/main/docs/wiki) ·
+[TESTE-LOCAL](https://github.com/GaabDevWeb/KernelBot/blob/main/TESTE-LOCAL.md)
+
+</sub>
